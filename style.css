@@ -1,0 +1,33 @@
+.box{
+    height: 500px;
+    width: 1500px;
+    background-color: brown;
+}
+
+
+
+
+@media only screen and (max-width: 1000px){
+    .box{
+        background-color: blue;
+    }
+}
+
+@media only screen and (max-width: 800px){
+    .box{
+        background-color: rgb(43, 255, 0);
+    }
+}
+
+
+@media only screen and (max-width: 500px){
+    .box{
+        background-color: rgb(255, 0, 0);
+    }
+}
+
+@media only screen and (max-width: 300px){
+    .box{
+        background-color: rgb(255, 247, 0);
+    }
+}
